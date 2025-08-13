@@ -1,6 +1,6 @@
 import requests
 
-API_KEY = "a861a2a4c41678e2c17906ceb226da3e"  # paste your actual API key
+API_KEY = "a861a2a4c41678e2c17906ceb226da3e"
 BASE_URL = "https://api.openweathermap.org/data/2.5/weather"
 
 city = input("Enter city name: ")
